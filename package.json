@@ -1,0 +1,10 @@
+{
+  "name": "cli-anything-excalidraw-backend",
+  "private": true,
+  "type": "module",
+  "description": "Node-side export helper for cli-anything-excalidraw",
+  "dependencies": {
+    "@excalidraw/excalidraw": "^0.18.0",
+    "jsdom": "^24.0.0"
+  }
+}
